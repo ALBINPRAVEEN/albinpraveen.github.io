@@ -1,8 +1,8 @@
 Options -Indexes
 
-ErrorDocument 403 https://albinpraveen.xyz/404
-ErrorDocument 404 https://albinpraveen.xyz/404
-ErrorDocument 500 https://albinpraveen.xyz/500
+ErrorDocument 403 https://albinpraveen.com
+ErrorDocument 404 https://albinpraveen.com
+ErrorDocument 500 https://albinpraveen.com
 
 RewriteEngine On
 RewriteCond %{HTTP:X-Forwarded-Proto} !https
