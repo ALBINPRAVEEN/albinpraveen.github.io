@@ -1,0 +1,29 @@
+.work-section{position:relative;min-height:100vh;padding:110px 0 70px}
+.work-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:24px;--card:#211f27;--text:#fff;--muted:#b9b5c6;--accent:#8a1df0}
+.work-grid article{border:1px solid #35323f;background:var(--card);padding:22px;color:var(--muted);text-align:left}
+.work-grid .tag{font-size:12px;margin:0}
+.work-grid h3{color:var(--text);font-size:20px;margin:4px 0}
+.work-grid svg{display:block;width:100%;max-width:400px;height:auto;margin:14px auto;color:var(--muted)}
+.work-grid dt{color:#b47bff;font-size:13px;margin-top:8px}
+.work-grid dd{font-size:14px;line-height:1.6;margin:0}
+#theme-toggle{position:fixed;right:18px;bottom:18px;z-index:1000;width:42px;height:42px;border:1px solid #7a06e1;border-radius:50%;background:#7a06e1;color:#fff;font-size:18px;cursor:pointer}
+.certification a.lightbox-image,figure a.lightbox-image{display:block;cursor:zoom-in}
+/* dark mode: only the light sections change, the dark ones already match */
+body.dark .light-section{background:#211f27;color:#c9c6d3}
+body.dark .light-section h2,body.dark .light-section h3,body.dark .light-section h4,body.dark .light-section .skill-title{color:#fff}
+body.dark .light-section p,body.dark .light-section .text{color:#c9c6d3}
+body.dark .light-section .theme_color,body.dark .light-section .sec-title .title,body.dark .light-section h3 a:hover{color:#a24dff}
+body.dark .light-section .service-block .inner-box,body.dark .light-section .news-block .lower-content{background:#2b2933}
+body.dark .light-section .sec-icon,body.dark .light-section .sec-count{color:#c9c6d3;border-color:#55515f}
+body.dark .light-section .sec-float-text,body.dark .light-section .service-block .count-text,body.dark .light-section .service-block .big-title{opacity:.25}
+.work-section .sec-title h2{color:#c9c6d3}
+.work-grid .tag{color:var(--muted)}
+.work-grid svg text{font-size:11.5px}
+.work-grid svg text+text{font-size:9.5px}
+body.dark .main-header .logo-light{display:block}
+body.dark .main-header .logo-dark{display:none}
+body.dark .light-section .news-block .lower-content h3 a{color:#fff}
+body.dark .light-section .news-block .link{color:#a24dff}
+body.dark .light-section .news-block .link .icon{background:#2b2933;color:#a24dff}
+body.dark .light-section .sec-icon span{color:#c9c6d3}
+body.dark .light-section .sec-icon{border:1px solid #55515f}

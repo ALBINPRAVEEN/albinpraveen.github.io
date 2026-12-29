@@ -328,12 +328,12 @@
 	if($('#pagepiling').length) {
 	    $('#pagepiling').pagepiling({
 	        menu: '#menu',
-	        anchors: ['Home', 'About', 'Resume', 'Skills','Certifications',  'Projects' , 'Contact'],
+	        anchors: ['Home', 'About', 'Resume', 'Skills','Certifications', 'Work', 'Projects', 'Contact'],
 	        direction: 'vertical',
-	        keyboardScrolling:false,
+	        keyboardScrolling:true,
 	        navigation: {
 	            'position': 'left',
-	            'tooltips': ['Home', 'About', 'Resume', 'Skills', 'Certifications', 'Projects','Contact']
+	            'tooltips': ['Home', 'About', 'Resume', 'Skills', 'Certifications', 'Work', 'Projects','Contact']
 	        },
 	        
 	        afterLoad: function(anchorLink, index){

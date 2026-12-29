@@ -1,60 +1,1424 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Albin Praveen | System Administrator</title>
-<meta name="description" content="System Administrator in London, Ontario working with Entra ID, Microsoft 365 and PowerShell. Projects, experience and certifications.">
-<link rel="canonical" href="https://albinpraveen.com/">
-<meta property="og:type" content="website"><meta property="og:title" content="Albin Praveen | System Administrator"><meta property="og:description" content="System Administrator in London, Ontario working with Entra ID, Microsoft 365 and PowerShell. Projects, experience and certifications.">
-<meta property="og:url" content="https://albinpraveen.com/"><meta property="og:image" content="https://albinpraveen.com/images/og.png"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="./images/favicon.png">
-<script src="./js/theme.js"></script>
-<link rel="stylesheet" href="./css/site.css">
+<!-- Stylesheets -->
+
+<link href="css/bootstrap.css" rel="stylesheet">
+<link href="css/jquery.pagepiling.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+<link href="css/responsive.css" rel="stylesheet">
+<link href="css/jquery.fancybox.min.css" rel="stylesheet">
+<link href="css/extra.css" rel="stylesheet">
+
+<link rel="shortcut icon" href="./images/favicon.png" type="image/x-icon">
+<link rel="icon" href="./images/favicon.png" type="image/x-icon">
+
+<!-- Responsive -->
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!--[if lt IE 9]><script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.js"></script><![endif]-->
+<!--[if lt IE 9]><script src="js/respond.js"></script><![endif]-->
+<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-WNJHG94HSE"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-WNJHG94HSE');</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-WNJHG94HSE');
+</script>
+<meta name="description" content="Albin Praveen, System Administrator: Entra ID, Microsoft 365 and PowerShell. Projects, experience and certifications.">
+<meta name="copyright" content="ALBIN PRAVEEN">
+<meta name ="keywords" content ="albinpraveen,ALBINPRAVEEN,albin praveen,Albin Praveen,Dev alby,albin,alby,iamalbinpraveen,i_am_albin_praveen"/>
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://albinpraveen.com/">
+<meta property="og:title" content="Albin Praveen | System Administrator">
+<meta property="og:description" content="Albin Praveen, System Administrator: Entra ID, Microsoft 365 and PowerShell. Projects, experience and certifications.">
+<meta property="og:image" content="https://albinpraveen.com/images/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Albin Praveen | System Administrator">
+<meta name="twitter:description" content="Albin Praveen, System Administrator: Entra ID, Microsoft 365 and PowerShell. Projects, experience and certifications.">
+<meta name="twitter:image" content="https://albinpraveen.com/images/og.png">
 </head>
+
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header><a class="name" href="#top">Albin Praveen</a><nav aria-label="Sections"><a href="#about">About</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></nav><button type="button" id="theme"></button></header>
-<main id="main">
-<section id="top" class="hero"><div>
-<p class="kicker">London, Ontario</p>
-<h1>System Administrator<br><span>Entra ID · Microsoft 365 · PowerShell</span></h1>
-<p>I'm Albin Praveen. I manage identity, endpoints and cloud systems, and I like building things that keep running.</p>
-<p class="actions"><a class="btn" href="#work">See my work</a><a class="btn ghost" href="./resume.pdf" download>Download resume</a></p>
-<p class="social"><a href="https://github.com/ALBINPRAVEEN" target="_blank" rel="noopener">GitHub</a><a href="https://www.instagram.com/i_am_albin_praveen/" target="_blank" rel="noopener">Instagram</a><a href="https://telegram.me/i_am_albin_pravee" target="_blank" rel="noopener">Telegram</a><a href="https://discordapp.com/users/i_am_albin_praveen#5663" target="_blank" rel="noopener">Discord</a></p>
-</div><img src="./images/me.jpg" alt="Albin Praveen"></section>
-<section id="about"><h2>About</h2>
-<p>System Administrator and Computer Systems Technology student with a passion for troubleshooting.</p>
-<p>I work across Windows, Linux and macOS, with a strong interest in open source.</p>
-<p>I aim for fast, user-friendly infrastructure, whether working alone or in a team.</p>
-<div class="grid"><article><h3>Identity &amp; access</h3><p>User lifecycle across Entra ID and Active Directory, secured with SAML SSO and multi-factor authentication.</p></article><article><h3>Automation</h3><p>PowerShell scripts for server management, client-side tasks and API-driven workflows.</p></article><article><h3>Hybrid cloud</h3><p>On-premises hardware and Azure together, including virtual machines and enterprise apps.</p></article><article><h3>Security</h3><p>Perimeter hardening and alert response with CrowdStrike, Microsoft Defender and firewall policies.</p></article><article><h3>Collaboration</h3><p>Exchange Online, SharePoint and tools such as Zoom Rooms.</p></article><article><h3>Networking</h3><p>Cisco switching and routing, Palo Alto firewalls and IronPort.</p></article></div></section>
-<section id="work"><h2>Featured work</h2>
-<div class="featured">
-<article><p class="tag">Personal project</p><h3>Home server failover</h3><svg viewBox="0 0 320 190" role="img" aria-label="Failover design: visitors reach a virtual address that follows whichever server is active"><defs><marker id="a89" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs><line x1="140" y1="52" x2="80" y2="98" stroke="currentColor" stroke-width="1.5" marker-end="url(#a89)"/><line x1="180" y1="52" x2="240" y2="98" stroke="currentColor" stroke-width="1.5" marker-end="url(#a89)"/><line x1="144" y1="124" x2="176" y2="124" stroke="currentColor" stroke-width="1.5" marker-end="url(#a89)"/><g><rect x="91" y="4" width="138" height="48" rx="10" fill="var(--card)" stroke="var(--accent)" stroke-width="1.5"/><text x="160" y="25" text-anchor="middle" font-weight="700" font-size="13" fill="var(--text)">Visitors</text><text x="160" y="41" text-anchor="middle" font-size="11" fill="var(--muted)">Cloudflare / private VPN</text></g><g><rect x="4" y="100" width="138" height="48" rx="10" fill="var(--card)" stroke="var(--accent)" stroke-width="1.5"/><text x="73" y="121" text-anchor="middle" font-weight="700" font-size="13" fill="var(--text)">Primary server</text><text x="73" y="137" text-anchor="middle" font-size="11" fill="var(--muted)">Ubuntu, active</text></g><g><rect x="178" y="100" width="138" height="48" rx="10" fill="var(--card)" stroke="var(--accent)" stroke-width="1.5"/><text x="247" y="121" text-anchor="middle" font-weight="700" font-size="13" fill="var(--text)">Standby server</text><text x="247" y="137" text-anchor="middle" font-size="11" fill="var(--muted)">takes over on failure</text></g></svg>
-<dl><dt>Problem</dt><dd>If my home server stopped, everything on it stopped with it.</dd><dt>Solution</dt><dd>A second machine on standby with automatic failover and failback, a virtual address that follows the active server, and daily configuration backups.</dd><dt>Result</dt><dd>Failover and failback worked in a power-off test.</dd></dl></article>
-<article><p class="tag">Course project · team of 3 · in progress</p><h3>Hybrid identity and policy modernization</h3><svg viewBox="0 0 320 190" role="img" aria-label="Planned migration: on-premises Active Directory syncs to Entra ID, and policies move from Group Policy to Intune"><defs><marker id="a112" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs><line x1="144" y1="44" x2="176" y2="44" stroke="currentColor" stroke-width="1.5" marker-end="url(#a112)"/><line x1="144" y1="144" x2="176" y2="144" stroke="currentColor" stroke-width="1.5" marker-end="url(#a112)"/><g><rect x="4" y="20" width="138" height="48" rx="10" fill="var(--card)" stroke="var(--accent)" stroke-width="1.5"/><text x="73" y="41" text-anchor="middle" font-weight="700" font-size="13" fill="var(--text)">Active Directory</text><text x="73" y="57" text-anchor="middle" font-size="11" fill="var(--muted)">on-premises</text></g><g><rect x="178" y="20" width="138" height="48" rx="10" fill="var(--card)" stroke="var(--accent)" stroke-width="1.5"/><text x="247" y="41" text-anchor="middle" font-weight="700" font-size="13" fill="var(--text)">Entra ID</text><text x="247" y="57" text-anchor="middle" font-size="11" fill="var(--muted)">cloud identity</text></g><g><rect x="4" y="120" width="138" height="48" rx="10" fill="var(--card)" stroke="var(--accent)" stroke-width="1.5"/><text x="73" y="141" text-anchor="middle" font-weight="700" font-size="13" fill="var(--text)">Group Policy</text><text x="73" y="157" text-anchor="middle" font-size="11" fill="var(--muted)">today</text></g><g><rect x="178" y="120" width="138" height="48" rx="10" fill="var(--card)" stroke="var(--accent)" stroke-width="1.5"/><text x="247" y="141" text-anchor="middle" font-weight="700" font-size="13" fill="var(--text)">Intune</text><text x="247" y="157" text-anchor="middle" font-size="11" fill="var(--muted)">target</text></g></svg>
-<dl><dt>Problem</dt><dd>A mid-sized organization manages devices with on-premises Group Policy.</dd><dt>Plan</dt><dd>Move to Intune in phases: pilot, coexistence, then cloud-first.</dd><dt>My part</dt><dd>Cloud architecture, identity sync with Entra Connect, hybrid verification and proof-of-concept documentation.</dd></dl></article>
+
+<!-- Preloader -->
+<div class="preloader">
+    <div class="preloader_inner">0%</div>
+    <div class="loader-bar"></div>
 </div>
-<h2>More projects</h2><div class="projects"><a class="project" href="https://rubix-cube.vercel.app/" target="_blank" rel="noopener"><img src="images/project/cube.webp" alt="" loading="lazy"><b>Rubik&#x27;s Cube Game</b><span>Game</span></a><a class="project" href="https://music-player-seven-sigma.vercel.app/" target="_blank" rel="noopener"><img src="images/project/musicplayer.jpg" alt="" loading="lazy"><b>Music Player Web App</b><span>Music Player</span></a><a class="project" href="https://clock-ui-ten.vercel.app/" target="_blank" rel="noopener"><img src="images/project/clock.webp" alt="" loading="lazy"><b>Clock UI</b><span>Clock UI</span></a><a class="project" href="https://albinpraveen.github.io/birthday/" target="_blank" rel="noopener"><img src="images/project/birthday.webp" alt="" loading="lazy"><b>Birthday Wish Website</b><span>Website</span></a><a class="project" href="https://music-web-app-xi.vercel.app/" target="_blank" rel="noopener"><img src="images/project/musicplayer.webp" alt="" loading="lazy"><b>Music Player Web App</b><span>Website</span></a><a class="project" href="https://weather-app-albin.vercel.app/" target="_blank" rel="noopener"><img src="images/project/weather.webp" alt="" loading="lazy"><b>Weather App</b><span>Website</span></a><a class="project" href="https://github.com/ALBINPRAVEEN/AlbyVideoVc" target="_blank" rel="noopener"><img src="images/project/video.webp" alt="" loading="lazy"><b>Telegram Cinema Bot</b><span>Bot</span></a><a class="project" href="https://malayalam.albinpraveen.com/" target="_blank" rel="noopener"><img src="images/project/radio.png" alt="" loading="lazy"><b>Malayalam Radio</b><span>Website</span></a><a class="project" href="https://pixelgame.vercel.app/" target="_blank" rel="noopener"><img src="images/project/pixel.png" alt="" loading="lazy"><b>Pixel Game</b><span>Website</span></a><a class="project" href="https://github-app-pink.vercel.app/" target="_blank" rel="noopener"><img src="images/project/github.webp" alt="" loading="lazy"><b>Github App</b><span>Website</span></a><a class="project" href="https://editor-io-tau.vercel.app/" target="_blank" rel="noopener"><img src="images/project/prgm.webp" alt="" loading="lazy"><b>Text Editor</b><span>Website</span></a><a class="project" href="https://github.com/ALBINPRAVEEN/ALBY-TERMUX" target="_blank" rel="noopener"><img src="images/project/code.webp" alt="" loading="lazy"><b>Termux Custom Theme</b><span>Website</span></a><a class="project" href="https://github.com/ALBINPRAVEEN/AlbyVideoPlayer1" target="_blank" rel="noopener"><img src="images/project/dcai.webp" alt="" loading="lazy"><b>Telegram Video Bot</b><span>Bot</span></a><a class="project" href="https://christ.albinpraveen.com/" target="_blank" rel="noopener"><img src="images/project/christ.webp" alt="" loading="lazy"><b>Christian Malayalam Radio</b><span>Website</span></a><a class="project" href="https://albinpraveen.github.io/magnet-player/" target="_blank" rel="noopener"><img src="images/project/torrent.webp" alt="" loading="lazy"><b>Torrent web Player</b><span>Website</span></a></div></section>
-<section id="experience"><h2>Experience</h2>
-<article class="job"><h3>System Administrator · CARFAX Canada</h3><p class="when">Present</p><p>Hybrid identity and fleet management: PowerShell automation across Microsoft 365, Entra ID and Azure, zero-touch deployment and endpoint hardening on Windows and macOS.</p></article>
-<article class="job"><h3>Tier 1 NSC Support Analyst · EMCO Corporation</h3><p class="when">Sep 2024 – Dec 2024</p><p>Technical support for network and system issues, Active Directory management and Microsoft 365 applications.</p></article>
-<h2>Education</h2>
-<article class="job"><h3>Advanced Diploma, Computer Systems Technology · Fanshawe College</h3><p class="when">2023 – Present</p></article>
-<article class="job"><h3>XII CBSE, Computer and Maths stream · High school, India</h3><p class="when">2021 – 2022</p></article></section>
-<section id="certifications"><h2>Certifications and courses</h2>
-<p class="progress"><b>CCNA</b> · In progress</p>
-<details><summary>Show 22 certificates and course completions</summary><div class="certs"><figure><a href="./images/certificates/base1.png" target="_blank" rel="noopener"><img src="./images/certificates/base1.png" alt="Cybersecurity Management certificate" loading="lazy"></a><figcaption><b>Cybersecurity Management</b><span>attackiq.com</span></figcaption></figure><figure><a href="./images/certificates/cyber2022.jfif" target="_blank" rel="noopener"><img src="./images/certificates/cyber2022.jfif" alt="Advent Of Cyber 2022 certificate" loading="lazy"></a><figcaption><b>Advent Of Cyber 2022</b><span>tryhackme.com</span></figcaption></figure><figure><a href="./images/certificates/yhills-cc.png" target="_blank" rel="noopener"><img src="./images/certificates/yhills-cc.png" alt="Yhills Course Completion certificate" loading="lazy"></a><figcaption><b>Yhills Course Completion</b><span>yhills.com</span></figcaption></figure><figure><a href="./images/certificates/yhills-in.png" target="_blank" rel="noopener"><img src="./images/certificates/yhills-in.png" alt="Yhills Internship certificate" loading="lazy"></a><figcaption><b>Yhills Internship</b><span>yhills.com</span></figcaption></figure><figure><a href="./images/certificates/cert1.png" target="_blank" rel="noopener"><img src="./images/certificates/cert1.png" alt="IBM Cyber Fundamentals certificate" loading="lazy"></a><figcaption><b>IBM Cyber Fundamentals</b><span>ibm.com</span></figcaption></figure><figure><a href="./images/certificates/cert2.png" target="_blank" rel="noopener"><img src="./images/certificates/cert2.png" alt="National Cyber Awareness certificate" loading="lazy"></a><figcaption><b>National Cyber Awareness</b><span>gov.in</span></figcaption></figure><figure><a href="./images/certificates/cyber2020.png" target="_blank" rel="noopener"><img src="./images/certificates/cyber2020.png" alt="Advent Of Cyber 2020 certificate" loading="lazy"></a><figcaption><b>Advent Of Cyber 2020</b><span>tryhackme.com</span></figcaption></figure><figure><a href="./images/certificates/ms.png" target="_blank" rel="noopener"><img src="./images/certificates/ms.png" alt="Microsoft White Hacker certificate" loading="lazy"></a><figcaption><b>Microsoft White Hacker</b><span>microsoft.com</span></figcaption></figure><figure><a href="./images/certificates/completebegineer.png" target="_blank" rel="noopener"><img src="./images/certificates/completebegineer.png" alt="Complete Beginner path certificate" loading="lazy"></a><figcaption><b>Complete Beginner path</b><span>tryhackme.com</span></figcaption></figure><figure><a href="./images/certificates/presecurity.png" target="_blank" rel="noopener"><img src="./images/certificates/presecurity.png" alt="Pre Security certificate" loading="lazy"></a><figcaption><b>Pre Security</b><span>tryhackme.com</span></figcaption></figure><figure><a href="./images/certificates/webfundamnetals.png" target="_blank" rel="noopener"><img src="./images/certificates/webfundamnetals.png" alt="Web Fundamentals certificate" loading="lazy"></a><figcaption><b>Web Fundamentals</b><span>tryhackme.com</span></figcaption></figure><figure><a href="./images/certificates/offensivepentest.png" target="_blank" rel="noopener"><img src="./images/certificates/offensivepentest.png" alt="Offensive Pentesting certificate" loading="lazy"></a><figcaption><b>Offensive Pentesting</b><span>tryhackme.com</span></figcaption></figure><figure><a href="./images/certificates/comptia+.png" target="_blank" rel="noopener"><img src="./images/certificates/comptia+.png" alt="Pentest+ learning path certificate" loading="lazy"></a><figcaption><b>Pentest+ learning path</b><span>tryhackme.com</span></figcaption></figure><figure><a href="./images/certificates/cyberdefence.png" target="_blank" rel="noopener"><img src="./images/certificates/cyberdefence.png" alt="Cyber Defence certificate" loading="lazy"></a><figcaption><b>Cyber Defence</b><span>tryhackme.com</span></figcaption></figure><figure><a href="./images/certificates/cyber2021.png" target="_blank" rel="noopener"><img src="./images/certificates/cyber2021.png" alt="Advent Of Cyber 2021 certificate" loading="lazy"></a><figcaption><b>Advent Of Cyber 2021</b><span>tryhackme.com</span></figcaption></figure><figure><a href="./images/certificates/cehbeg.png" target="_blank" rel="noopener"><img src="./images/certificates/cehbeg.png" alt="Ethical Hacking for Beginners certificate" loading="lazy"></a><figcaption><b>Ethical Hacking for Beginners</b><span>simplilearn.com</span></figcaption></figure><figure><a href="./images/certificates/pycore" target="_blank" rel="noopener"><img src="./images/certificates/pycore" alt="Python Core certificate" loading="lazy"></a><figcaption><b>Python Core</b><span>sololearn.com</span></figcaption></figure><figure><a href="./images/certificates/ds.png" target="_blank" rel="noopener"><img src="./images/certificates/ds.png" alt="Python Data Structures certificate" loading="lazy"></a><figcaption><b>Python Data Structures</b><span>sololearn.com</span></figcaption></figure><figure><a href="./images/certificates/pybegineer" target="_blank" rel="noopener"><img src="./images/certificates/pybegineer" alt="Python for Beginners certificate" loading="lazy"></a><figcaption><b>Python for Beginners</b><span>sololearn.com</span></figcaption></figure><figure><a href="./images/certificates/sql" target="_blank" rel="noopener"><img src="./images/certificates/sql" alt="SQL certificate" loading="lazy"></a><figcaption><b>SQL</b><span>sololearn.com</span></figcaption></figure><figure><a href="./images/certificates/php.png" target="_blank" rel="noopener"><img src="./images/certificates/php.png" alt="PHP certificate" loading="lazy"></a><figcaption><b>PHP</b><span>sololearn.com</span></figcaption></figure><figure><a href="./images/certificates/html" target="_blank" rel="noopener"><img src="./images/certificates/html" alt="HTML certificate" loading="lazy"></a><figcaption><b>HTML</b><span>sololearn.com</span></figcaption></figure></div></details></section>
-<section id="contact"><h2>Get in touch</h2><p><a href="mailto:hi@albinpraveen.com">hi@albinpraveen.com</a> · Canada</p>
-<form action="https://formsubmit.co/7abf26e252ce12491f5dbd878aaddf33" method="POST">
-<input type="hidden" name="_captcha" value="false"><input type="hidden" name="_template" value="table"><input type="hidden" name="_next" value="https://albinpraveen.com/thankyou.html">
+
+<div class="page-wrapper">
+    <!-- Main Header-->
+    <header class="main-header">
+        <div class="main-box">
+            <div class="logo">
+                <a href="./">
+                    <img src="images/logo.png" width="90" height="90" alt="" title="" class="logo-light">
+                    <img src="images/logo-dark.png" width="90" height="90" alt="" title="" class="logo-dark">
+                </a>
+            </div>
+        </div>
+    </header>
+    <!--End Main Header -->
+    
+    <!-- Sidenav Bar -->
+    <section class="sidenav-bar">
+        <!-- menu-backdrop -->
+        <div class="menu-backdrop"></div>
+
+        <div class="nav-box">
+            <div class="inner-box">
+                <div class="upper-box">
+                    <div class="btn-box"><button class="nav-toggler"><span class="flaticon-close-1"></span></button></div>
+                </div>
+
+                <!-- .Side Nav -->
+                <nav class="side-nav">
+                    <ul class="navigation" id="menu">
+                        <li data-menuanchor="Home"><a href="#Home">Home</a></li>
+                        <li data-menuanchor="About"><a href="#About">About</a></li>
+                        <li data-menuanchor="Resume"><a href="#Resume">Resume</a></li>
+                        <li data-menuanchor="Services"><a href="#Skills">Skills</a></li>
+                        <li data-menuanchor="Certifications"><a href="#Certifications">Certifications</a></li>
+                        <li data-menuanchor="Work"><a href="#Work">Featured Work</a></li>
+                        <li data-menuanchor="Projects"><a href="#Projects">Projects</a></li> 
+                        <li data-menuanchor="Contact"><a href="#Contact">Contact</a></li>
+                    </ul> 
+
+
+                </nav><!-- /.Side-menu -->
+
+                <!-- Bottom Box -->
+                <div class="bottom-box">
+                    <div class="copyright-text">Copyright © 2026 Made by <a href="https://www.instagram.com/i_am_albin_praveen/"></a>ALBINPRAVEEN<br> All Rights Reserved.</div>
+
+                    <ul class="social-icon-one">
+                        <li><a href="https://www.instagram.com/i_am_albin_praveen/" aria-label="Instagram"><span class="fab fa-instagram"></span></a></li>
+                        <li><a href="https://telegram.me/i_am_albin_pravee" aria-label="Telegram"><span class="fab fa-telegram"></span></a></li>
+                        
+                        <li><a href="mailto:hi@albinpraveen.com" aria-label="Email"><span class="fab flaticon-envelope"></span></a></li>
+                        <li><a href="https://github.com/ALBINPRAVEEN" aria-label="GitHub"><span class="fab fa-github"></span></a></li>
+                        <li><a href="https://discordapp.com/users/i_am_albin_praveen#5663" aria-label="Discord"><span class="fab fa-discord"></span></a></li>
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--End Sidenav Bar -->
+
+
+    <div id="pagepiling">
+
+        <!-- Banner Section -->
+        <section class="pp-scrollable section" id="Home">
+            <div class="banner-section">
+                <div class="sec-icon"><span class="flaticon-home-page"></span></div>
+                <div class="sec-count">01</div>
+                <div class="sec-float-text">
+                    <span>H</span>
+                    <span>O</span>
+                    <span>M</span>
+                    <span>E</span>
+                </div>
+
+                <div class=" auto-container">
+                    <div class="row">
+                        <div class="content-column col-lg-6 col-md-6">
+                            <div class="content-box">
+                                <div class="inner-box">
+                                    <!-- Title Box -->
+                                    <div class="title-box">
+                                        <h4>System Administrator</h4>
+                                        <h2>I'm Albin Praveen.</h2>
+                                        <p>Entra ID · Microsoft 365 · PowerShell<br> Explore my work, skills and projects.</p>
+                                    </div>
+
+                                    <ul class="social-icon-one">
+                                        <li><a href="https://www.instagram.com/i_am_albin_praveen/" aria-label="Instagram"><span class="fab fa-instagram"></span></a></li>
+                                        <li><a href="https://telegram.me/i_am_albin_pravee" aria-label="Telegram"><span class="fab fa-telegram"></span></a></li>
+                                        
+                                        <li><a href="mailto:hi@albinpraveen.com" aria-label="Email"><span class="fab flaticon-envelope"></span></a></li>
+                                        <li><a href="https://github.com/ALBINPRAVEEN" aria-label="GitHub"><span class="fab fa-github"></span></a></li>
+                                        <li><a href="https://discordapp.com/users/i_am_albin_praveen#5663" aria-label="Discord"><span class="fab fa-discord"></span></a></li>
+
+
+                                    </ul>
+                                    <!-- Download CV -->
+   
+                                    <div class="download-cv">
+                                        <a href="./resume.pdf" class="theme-btn btn-style-one"><span class="btn-title">Download resume<span class="icon flaticon-download"></span></span></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Image Box / Right side Image -->
+                    <div class="image-column">
+                        <div class="background-shape" style="background-image: url(images/icons/shape.png);"></div>
+                        <div class="main-image"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End Banner Section -->
+
+        <!-- About Me -->
+        <section class="section light-section pp-scrollable" id="About">
+            <div class="about-me">
+                <div class="sec-icon"><span class="flaticon-black-male-user-symbol"></span></div>
+                <div class="sec-count">02</div>
+                <div class="sec-float-text">
+                    <span>A</span>
+                    <span>B</span>
+                    <span>O</span>
+                    <span>U</span>
+                    <span>T</span>
+                </div>
+                <div class="auto-container">
+                    <div class="center-box">
+                        <div class="center-inner">            
+                            <div class="sec-title">
+                                <span class="title">BASIC INFO ABOUT ME</span>
+                                <h2>About Myself</h2>
+                            </div>
+
+                            <div class="row">
+                                <!-- Content column -->
+                                <div class="content-column col-lg-7 col-md-12 col-sm-12 order-2">
+                                    <div class="inner-column">
+                                        <div class="text-box">
+                                            <h4>Hi I'm <span class="theme_color">ALBIN PRAVEEN</span> currently from  <span class="theme_color">CANADA</span></h4>
+                                            <p>System Administrator at CARFAX Canada, working with Entra ID, Microsoft 365 and PowerShell.<br>Computer Systems Technology student at Fanshawe College.<br>I enjoy troubleshooting and building across Windows, Linux and macOS.</p>
+                                        </div>
+
+                                        <!--Progress-->
+                                        <div class="progress-bars row">
+                                            <div class="bar-item col-lg-6 col-md-6 col-sm-12">
+                                                <div class="skill-header">
+                                                    <div class="skill-title">OS Administration</div>
+                                                </div>
+                                                <div class="skill-bar">
+                                                    <div class="bar-inner">
+                                                        <div class="bar progress-line" data-width="80">
+                                                            <div class="skill-percentage"><div class="count-box"><span class="count-text" data-speed="2000" data-stop="80">0</span>%</div></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!--Skill Item-->
+                                            <div class="bar-item col-lg-6 col-md-6 col-sm-12">
+                                                <div class="skill-header">
+                                                    <div class="skill-title">NETWORKING</div>
+                                                </div>
+                                                <div class="skill-bar">
+                                                    <div class="bar-inner">
+                                                        <div class="bar progress-line" data-width="85">
+                                                            <div class="skill-percentage"><div class="count-box"><span class="count-text" data-speed="2000" data-stop="85">0</span>%</div></div>
+                                                        </div>   
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!--Skill Item-->
+                                            <div class="bar-item col-lg-6 col-md-6 col-sm-12">
+                                                <div class="skill-header">
+                                                    <div class="skill-title">SCRIPTING</div>
+                                                </div>
+                                                <div class="skill-bar">
+                                                    <div class="bar-inner">
+                                                        <div class="bar progress-line" data-width="90">
+                                                            <div class="skill-percentage"><div class="count-box"><span class="count-text" data-speed="2000" data-stop="90">0</span>%</div></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!--Skill Item-->
+                                            <div class="bar-item col-lg-6 col-md-6 col-sm-12">
+                                                <div class="skill-header clearfix">
+                                                    <div class="skill-title">TROUBLESHOOTING</div>
+                                                </div>
+                                                <div class="skill-bar">
+                                                    <div class="bar-inner">
+                                                        <div class="bar progress-line" data-width="60">
+                                                            <div class="skill-percentage"><div class="count-box"><span class="count-text" data-speed="2000" data-stop="60">0</span>%</div></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+ <!--Skill Item-->
+                                            <div class="bar-item col-lg-6 col-md-6 col-sm-12">
+                                                <div class="skill-header">
+                                                    <div class="skill-title">Optimization</div>
+                                                </div>
+                                                <div class="skill-bar">
+                                                    <div class="bar-inner">
+                                                        <div class="bar progress-line" data-width="50">
+                                                            <div class="skill-percentage"><div class="count-box"><span class="count-text" data-speed="2000" data-stop="50">0</span>%</div></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+
+                                            <!--Skill Item-->
+                                            <div class="bar-item col-lg-6 col-md-6 col-sm-12">
+                                                <div class="skill-header clearfix">
+                                                    <div class="skill-title">Virtualization</div>
+                                                </div>
+                                                <div class="skill-bar">
+                                                    <div class="bar-inner">
+                                                        <div class="bar progress-line" data-width="40">
+                                                            <div class="skill-percentage"><div class="count-box"><span class="count-text" data-speed="2000" data-stop="40">0</span>%</div></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+
+                                        </div>
+
+                                        <div class="fact-counter">
+                                            <div class="row clearfix">
+                                                <!--Column-->
+                                                <div class="counter-column col-xl-4 col-lg-6 col-md-4 col-sm-4">
+                                                    <div class="count-box">
+                                                        <span class="icon flaticon-fire"></span>
+                                                        <span class="count-text" data-speed="3000" data-stop="150">0</span>
+                                                        <h4 class="counter-title">Projects completed</h4>
+                                                    </div>
+                                                </div>
+
+                                                <!--Column-->
+                                                <div class="counter-column col-xl-4 col-lg-6 col-md-4 col-sm-4">
+                                                    <div class="count-box">
+                                                        <span class="icon flaticon-programming"></span>
+                                                        <span class="count-text" data-speed="3000" data-stop="17">0</span>
+                                                        <h4 class="counter-title">Medals</h4>
+                                                    </div>
+                                                </div>
+
+                                                <!--Column-->
+                                                <div class="counter-column col-xl-4 col-lg-6 col-md-4 col-sm-4">
+                                                    <div class="count-box">
+                                                        <span class="icon flaticon-friends-2"></span>
+                                                        <span class="count-text" data-speed="3000" data-stop="800">0</span>
+                                                        <h4 class="counter-title">Working Hours</h4>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Image column -->
+                                <div class="image-column col-lg-5 col-md-12 col-sm-12">
+                                    <div class="image-box">
+                                        <div class="image">
+                                            <img src="./images/me.jpg" alt="" data-depth="0.20" class="girl-img">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End About Me -->
+
+        <!-- Resume Section -->
+        <section class="section pp-scrollable" id="Resume">
+            <div class="resume-section">                
+                <div class="sec-icon"><span class="flaticon-cv"></span></div>
+                <div class="sec-count">03</div>
+                <div class="sec-float-text">
+                    <span>R</span>
+                    <span>E</span>
+                    <span>S</span>
+                    <span>U</span>
+                    <span>M</span>
+                    <span>E</span>
+                </div>
+                <div class="auto-container">
+                    <div class="center-box">
+                        <div class="center-inner">
+                            <div class="sec-title light">
+                                <span class="title">RESUME</span>
+                                <h2>Experience & Education</h2>
+                            </div>
+
+                            <div class="resume-tabs">
+
+                                <!--Tabs Box-->
+                                <ul class="resume-tab-btns tab-buttons clearfix">
+                                    <li class="resume-tab-btn active-btn" data-tab="#Education">Education</li>
+                                    <li class="resume-tab-btn" data-tab="#Experience">Experience</li>
+                                </ul>
+
+                                <div class="resume-tabs-content">
+                                    <!--Tab-->
+                                    <div class="resume-tab active-tab" id="Education">
+                                        <!-- Resume Carousel -->
+                                        <div class="resume-carousel owl-carousel owl-theme">
+                                            <!-- Slide Item -->
+                                            <div class="slide-item">
+                                                <!-- Resume Block -->
+                                               <!--  <div class="resume-block">
+                                                    <div class="inner-box">
+                                                        <div class="expirience">
+                                                            <h4>HIGH SCHOOL</h4>
+                                                            <span class="year">20 - Present</span>
+                                                        </div>
+                                                        <span class="devider"></span>
+                                                        <div class="text-box">
+                                                            <h4>XII MATHS-COMPUTER STREAM</h4>
+                                                            <p>I'm now in class XII in Computer-Maths stream</p> 
+                                                        </div>
+                                                    </div>
+                                                </div>--->
+
+                                                <!-- Resume Block -->
+                                                <div class="resume-block"><div class="inner-box">
+<div class="expirience"><h4>CCNA</h4><span class="year">In progress</span></div>
+<span class="devider"></span>
+<div class="text-box"><h4>Cisco Certified Network Associate</h4><p>Currently studying.</p></div>
+</div></div>
+<div class="resume-block">
+                                                    <div class="inner-box">
+                                                        <div class="expirience">
+                                                            <h4>FANSHAWE COLLEGE(CA)</h4>
+                                                            <span class="year">2023-Present</span>
+                                                        </div>
+                                                        <span class="devider"></span>
+                                                        <div class="text-box">
+                                                            <h4>Advanced diploma in Computer system technology</h4>
+                                                            <p>A computer student at FANSHAWE college.</p> 
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <!-- Resume Block -->
+                                                <div class="resume-block">
+                                                    <div class="inner-box">
+                                                        <div class="expirience">
+                                                            <h4>HIGH SCHOOL(IN)</h4>
+                                                            <span class="year">2021 - 2022</span>
+                                                        </div>
+                                                        <span class="devider"></span>
+                                                        <div class="text-box">
+                                                            <h4>XII CBSE</h4>
+                                                            <p>Computer-Maths stream in XII</p> 
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- Slide Item -->
+                                        <!----    <div class="slide-item">--->
+                                                <!-- Resume Block -->
+                                               <!---- <div class="resume-block">
+                                                    <div class="inner-box">
+                                                        <div class="expirience">
+                                                            <h4>GLOBAL UNIVERSITY</h4>
+                                                            <span class="year">2006 - 2012</span>
+                                                        </div>
+                                                        <span class="devider"></span>
+                                                        <div class="text-box">
+                                                            <h4>BACHELOR OF SCIENCE, MARKETING</h4>
+                                                            <p>Pellentesque mattis nisi vel diam fermentum faucibus. Nullam tempor erat non metus feugiat laoreet. Aliquam lobortis urna massa, ac finibus mauris vehicula eu. Ut arcu risus, rhoncus eget enim eu, imperdiet molestie ante. Nunc aliquam at dui nec pulvinar.</p> 
+                                                        </div>
+                                                    </div>
+                                                </div>
+--->
+                                                <!-- Resume Block -->
+                                          <!--       <div class="resume-block">
+                                                    <div class="inner-box">
+                                                        <div class="expirience">
+                                                            <h4>HARVARD UNIVERSITY</h4>
+                                                            <span class="year">2003 - 2005</span>
+                                                        </div>
+                                                        <span class="devider"></span>
+                                                        <div class="text-box">
+                                                            <h4>COURSES IN ART & DESIGN</h4>
+                                                            <p>Pellentesque mattis nisi vel diam fermentum faucibus. Nullam tempor erat non metus feugiat laoreet. Aliquam lobortis urna massa, ac finibus mauris vehicula eu. Ut arcu risus, rhoncus eget enim eu, imperdiet molestie ante. Nunc aliquam at dui nec pulvinar.</p> 
+                                                        </div>
+                                                    </div>
+                                                </div>
+--->
+                                                <!-- Resume Block -->
+                                            <!----    <div class="resume-block">
+                                                    <div class="inner-box">
+                                                        <div class="expirience">
+                                                            <h4>GLOBAL UNIVERSITY</h4>
+                                                            <span class="year">2006 - 2012</span>
+                                                        </div>
+                                                        <span class="devider"></span>
+                                                        <div class="text-box">
+                                                            <h4>BACHELOR OF SCIENCE, MARKETING</h4>
+                                                            <p>Pellentesque mattis nisi vel diam fermentum faucibus. Nullam tempor erat non metus feugiat laoreet. Aliquam lobortis urna massa, ac finibus mauris vehicula eu. Ut arcu risus, rhoncus eget enim eu, imperdiet molestie ante. Nunc aliquam at dui nec pulvinar.</p> 
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>--->
+                                        </div>
+                                    </div>
+
+                                    <!--Tab-->
+                                    <div class="resume-tab" id="Experience">
+                                        <!-- Resume Carousel -->
+                                        <div class="resume-carousel owl-carousel owl-theme">
+                                            <!-- Slide Item -->
+                                            <div class="slide-item">
+                                                <!-- Resume Block -->
+                                           <!----     <div class="resume-block">
+                                                    <div class="inner-box">
+                                                        <div class="expirience">
+                                                            <h4>HARVARD UNIVERSITY</h4>
+                                                            <span class="year">2006 - 2012</span>
+                                                        </div>
+                                                        <span class="devider"></span>
+                                                        <div class="text-box">
+                                                            <h4>BACHELOR OF SCIENCE, MARKETING</h4>
+                                                            <p>Pellentesque mattis nisi vel diam fermentum faucibus. Nullam tempor erat non metus feugiat laoreet. Aliquam lobortis urna massa, ac finibus mauris vehicula eu. Ut arcu risus, rhoncus eget enim eu, imperdiet molestie ante. Nunc aliquam at dui nec pulvinar.</p> 
+                                                        </div>
+                                                    </div>
+                                                </div>--->
+
+                                                <!-- Resume Block -->
+                                             <!----   <div class="resume-block">
+                                                    <div class="inner-box">
+                                                        <div class="expirience">
+                                                            <h4>GLOBAL UNIVERSITY</h4>
+                                                            <span class="year">2003 - 2005</span>
+                                                        </div>
+                                                        <span class="devider"></span>
+                                                        <div class="text-box">
+                                                            <h4>COURSES IN ART & DESIGN</h4>
+                                                            <p>Pellentesque mattis nisi vel diam fermentum faucibus. Nullam tempor erat non metus feugiat laoreet. Aliquam lobortis urna massa, ac finibus mauris vehicula eu. Ut arcu risus, rhoncus eget enim eu, imperdiet molestie ante. Nunc aliquam at dui nec pulvinar.</p> 
+                                                        </div>
+                                                    </div>
+                                                </div>--->
+
+                                                <!-- Resume Block -->
+                                          <!----      <div class="resume-block">
+                                                    <div class="inner-box">
+                                                        <div class="expirience">
+                                                            <h4>HARVARD UNIVERSITY</h4>
+                                                            <span class="year">2006 - 2012</span>
+                                                        </div>
+                                                        <span class="devider"></span>
+                                                        <div class="text-box">
+                                                            <h4>BACHELOR OF SCIENCE, MARKETING</h4>
+                                                            <p>Pellentesque mattis nisi vel diam fermentum faucibus. Nullam tempor erat non metus feugiat laoreet. Aliquam lobortis urna massa, ac finibus mauris vehicula eu. Ut arcu risus, rhoncus eget enim eu, imperdiet molestie ante. Nunc aliquam at dui nec pulvinar.</p> 
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+--->
+                                            <!-- Slide Item -->
+                                      <!----      <div class="slide-item">--->
+                                                <!-- Resume Block -->
+                                           <!----     <div class="resume-block">
+                                                    <div class="inner-box">
+                                                        <div class="expirience">
+                                                            <h4>GLOBAL UNIVERSITY</h4>
+                                                            <span class="year">2006 - 2012</span>
+                                                        </div>
+                                                        <span class="devider"></span>
+                                                        <div class="text-box">
+                                                            <h4>BACHELOR OF SCIENCE, MARKETING</h4>
+                                                            <p>Pellentesque mattis nisi vel diam fermentum faucibus. Nullam tempor erat non metus feugiat laoreet. Aliquam lobortis urna massa, ac finibus mauris vehicula eu. Ut arcu risus, rhoncus eget enim eu, imperdiet molestie ante. Nunc aliquam at dui nec pulvinar.</p> 
+                                                        </div>
+                                                    </div>
+                                                </div>--->
+
+                                                <div class="resume-block">
+                                                    <div class="inner-box">
+                                                        <div class="expirience">
+                                                            <h4>CARFAX CANADA</h4>
+                                                            <span class="year">Present</span>
+                                                        </div>
+                                                        <span class="devider"></span>
+                                                        <div class="text-box">
+                                                            <h4>SYSTEM ADMINISTRATOR</h4>
+                                                            <p>System Administrator specialized in hybrid identity orchestration and automated fleet management. Expert in leveraging PowerShell to streamline Microsoft 365, Entra ID, and Azure cloud operations. Focused on scaling organizational efficiency through zero-touch deployment and proactive endpoint hardening across multi-platform environments (Windows/macOS).</p> 
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <!-- Resume Block -->
+                                                <div class="resume-block">
+                                                    <div class="inner-box">
+                                                        <div class="expirience">
+                                                            <h4>EMCO CORPORATION</h4>
+                                                            <span class="year">Sep 2024 - Dec 2024</span>
+                                                        </div>
+                                                        <span class="devider"></span>
+                                                        <div class="text-box">
+                                                            <h4>Tier 1 NSC Support Analyst</h4>
+                                                            <p>Delivering advanced technical support, resolving complex network and system issues, managing and optimizing Active Directory environments, and ensuring seamless functionality of Microsoft 365 applications to enhance organizational efficiency.</p> 
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End Resume Section -->
+
+        <!-- Services Section -->
+        <section class="section light-section pp-scrollable" id="Skills">
+            <div class="services-section">
+                <div class="sec-icon"><span class="fa fa-cog"></span></div>
+                <div class="sec-count">04</div>
+                <div class="sec-float-text">
+                    <span>S</span>
+                    <span>E</span>
+                    <span>R</span>
+                    <span>V</span>
+                    <span>I</span>
+                    <span>C</span>
+                    <span>E</span>
+                    <span>S</span>
+                </div>
+                <div class="auto-container">
+                    <div class="center-box">
+                        <div class="center-inner">
+
+                            <div class="sec-title">
+                                <span class="title">ABOUT ME</span>
+                                <h2>My Services & Skills</h2>
+                            </div>
+
+                            <div class="row masonry-items-container">
+                                <!-- Services Block -->
+                                <div class="service-block masonry-item col-lg-4 col-md-6 col-sm-12">
+                                    <div class="inner-box">
+                                        <div class="floating-text">IAM</div>
+                                        <div class="title-box">
+                                            <span class="icon flaticon-edit-tools"></span>
+                                            <h3>IDENTITY AND ACCESS MANAGEMENT</h3>
+                                        </div>
+                                        <div class="text">Orchestrating the full user lifecycle across Entra ID and Active Directory while securing access through SAML SSO and multi-factor authentication.</div>
+                                    </div>
+                                </div>
+
+                                <!-- Services Block -->
+                                <div class="service-block masonry-item block-two col-lg-4 col-md-6 col-sm-12">
+                                    <div class="inner-box">
+                                        <div class="floating-text">AUTOMATION</div>
+                                        <div class="title-box">
+                                            <span class="icon flaticon-programming"></span>
+                                            <h3>AUTOMATION</h3>
+                                        </div>
+                                        <div class="text">Scaling infrastructure efficiency by developing custom PowerShell scripts for server management, client-side tasks, and API-driven workflows.</div>
+                                    </div>
+                                </div>
+
+                                <!-- Services Block -->
+                                <div class="service-block masonry-item block-three col-lg-4 col-md-6 col-sm-12">
+                                    <div class="inner-box">
+                                        <div class="floating-text">HYBRID</div>
+                                        <div class="title-box">
+                                            <span class="icon flaticon-writing"></span>
+                                            <h3>HYBRID</h3>
+                                        </div>
+                                        <div class="text">Maintaining a unified environment between on-premise hardware and Azure Cloud systems, including Virtual Machines and Enterprise Apps</div>
+                                    </div>
+                                </div>
+
+                                <!-- Services Block -->
+                                <div class="service-block masonry-item col-lg-4 col-md-6 col-sm-12">
+                                    <div class="inner-box">
+                                        <div class="floating-text">DEFENSE</div>
+                                        <div class="title-box">
+                                            <span class="icon flaticon-megaphone-1"></span>
+                                            <h3>DEFENSE</h3>
+                                        </div>
+                                        <div class="text">Hardening system perimeters and responding to security alerts using Crowdstrike, Microsoft Defender, and advanced firewall policies.</div>
+                                    </div>
+                                </div>
+
+                                <!-- Services Block -->
+                                <div class="service-block masonry-item col-lg-4 col-md-6 col-sm-12">
+                                    <div class="inner-box">
+                                        <div class="floating-text">UNIFIED</div>
+                                        <div class="title-box">
+                                            <span class="icon flaticon-focus-1"></span>
+                                            <h3>UNIFIED</h3>
+                                        </div>
+                                        <div class="text">Administrating core collaboration stacks including Exchange Online, SharePoint, and enterprise communication tools like Zoom Rooms.</div>
+                                    </div>
+                                </div>
+
+                                <!-- Services Block -->
+                                <div class="service-block masonry-item col-lg-4 col-md-6 col-sm-12">
+                                    <div class="inner-box">
+                                        <div class="floating-text">NETWORKING</div>
+                                        <div class="title-box">
+                                            <span class="icon flaticon-analytics"></span>
+                                            <h3>NETWORKING</h3>
+                                        </div>
+                                        <div class="text">Architecting robust connectivity using Cisco switching and routing while managing Palo Alto firewalls and IronPort to ensure secure, high-performance data flow.</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End Services Section -->
+
+
+
+ <section class="section pp-scrollable" id="Certifications">
+            <div class="portfolio-section">
+                <div class="sec-icon"><span class="flaticon-portfolio"></span></div>
+                <div class="sec-count">05</div>
+                <div class="sec-float-text"><span>C</span><span>E</span><span>R</span><span>T</span><span>I</span><span>F</span><span>I</span><span>C</span><span>A</span></span>T</span></span>I</span></span>O</span></span>N</span></span>S</span></div>
+
+                <div class="auto-container">
+                    <div class="center-box">
+                        <div class="center-inner">
+                            <div class="sec-title light">
+                                <span class="title">MY CERTIFICATIONS</span>
+                                <h2>CYBER CERTIFICATIONS</h2>
+                            </div>
+                            
+          <div class="portfolio-section">
+            <div class="card-group">
+                <div class="card">
+                  <div class="card-header">
+                    <h3 class="fw-bold text-dark">CYBERSECURITY MANAGEMENT</h3>
+                  </div>
+                  <div class="card-body">
+                    <figure><a href="./images/certificates/base1.png" class="lightbox-image" data-fancybox="certs" data-type="image"><img src="./images/certificates/base1.png" class="img-thumbnail" loading="lazy" alt="yhills" /></a></figure>
+                    <footer class="blockquote-footer">by <cite title="sololearn.com">attackiq.com</cite></footer>
+                  </div>
+                </div>
+                <div class="card">
+                  <div class="card-header">
+                    <h3 class="fw-bold text-dark">ADVENT OF CYBER 2022</h3>
+                  </div>
+                  <div class="card-body">
+                    <figure><a href="./images/certificates/cyber2022.jfif" class="lightbox-image" data-fancybox="certs" data-type="image"><img src="./images/certificates/cyber2022.jfif" class="img-thumbnail" loading="lazy" alt="yhills" /></a></figure>
+                    <footer class="blockquote-footer">by <cite title="microsoft.com">tryhackme.com</cite></footer>
+                  </div>
+                </div>
+
+            <div class="shine pt-5">
+            <div class="card-group">
+                <div class="card">
+                  <div class="card-header">
+                    <h3 class="fw-bold text-dark">YHILLS COURSE COMPLETION</h3>
+                  </div>
+                  <div class="card-body">
+                    <figure><a href="./images/certificates/yhills-cc.png" class="lightbox-image" data-fancybox="certs" data-type="image"><img src="./images/certificates/yhills-cc.png" class="img-thumbnail" loading="lazy" alt="yhills" /></a></figure>
+                    <footer class="blockquote-footer">by <cite title="sololearn.com">yhills.com</cite></footer>
+                  </div>
+                </div>
+                <div class="card">
+                  <div class="card-header">
+                    <h3 class="fw-bold text-dark">YHILLS INTERNSHIP</h3>
+                  </div>
+                  <div class="card-body">
+                    <figure><a href="./images/certificates/yhills-in.png" class="lightbox-image" data-fancybox="certs" data-type="image"><img src="./images/certificates/yhills-in.png" class="img-thumbnail" loading="lazy" alt="yhills" /></a></figure>
+                    <footer class="blockquote-footer">by <cite title="microsoft.com">yhills.com</cite></footer>
+                  </div>
+                </div>
+
+            <div class="shine pt-5">
+            <div class="card-group">
+                      <div class="card">
+                        <div class="card-header">
+                          <h3 class="fw-bold text-dark">IBM CYBER FUNDAMENTALS</h3>
+                        </div>
+                        <div class="card-body">
+                          <figure><a href="./images/certificates/cert1.png" class="lightbox-image" data-fancybox="certs" data-type="image"><img src="./images/certificates/cert1.png" class="img-thumbnail" loading="lazy" alt="ibm" /></a></figure>
+                          <footer class="blockquote-footer">by <cite title="sololearn.com">ibm</cite>.com</cite></footer>
+                        </div>
+                      </div>
+                      <div class="card">
+                        <div class="card-header">
+                          <h3 class="fw-bold text-dark">NATIONAL CYBER AWARENESS</h3>
+                        </div>
+                        <div class="card-body">
+                          <figure><a href="./images/certificates/cert2.png" class="lightbox-image" data-fancybox="certs" data-type="image"><img src="./images/certificates/cert2.png" class="img-thumbnail" loading="lazy" alt="yhills" /></a></figure>
+                          <footer class="blockquote-footer">by <cite title="microsoft.com">gov.in</cite></footer>
+                        </div>
+                      </div>
+                <div class="shine pt-5">
+                <div class="card-group">
+                  <div class="card">
+                    <div class="card-header">
+                      <h3 class="fw-bold text-dark">ADVENT OF CYBER 2020</h3>
+                    </div>
+                    <div class="card-body">
+                      <figure><a href="./images/certificates/cyber2020.png" class="lightbox-image" data-fancybox="certs" data-type="image"><img src="./images/certificates/cyber2020.png" class="img-thumbnail" loading="lazy" alt="Python Core" /></a></figure>
+                      <footer class="blockquote-footer">by <cite title="sololearn.com">tryhackme.com</cite></footer>
+                    </div>
+                  </div>
+                  <div class="card">
+                    <div class="card-header">
+                      <h3 class="fw-bold text-dark">MICROSOFT WHITE HACKER</h3>
+                    </div>
+                    <div class="card-body">
+                      <figure><a href="./images/certificates/ms.png" class="lightbox-image" data-fancybox="certs" data-type="image"><img src="./images/certificates/ms.png" class="img-thumbnail" loading="lazy" alt="MICROSOFT WHITE HACKER" /></a></figure>
+                      <footer class="blockquote-footer">by <cite title="microsoft.com">microsoft.com</cite></footer>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="shine pt-5">
+                <div class="card-group">
+                  <div class="card">
+                    <div class="card-header">
+                      <h3 class="fw-bold text-dark">Complete Beginner</h3>
+                    </div>
+                    <div class="card-body">
+                      <figure><a href="./images/certificates/completebegineer.png" class="lightbox-image" data-fancybox="certs" data-type="image"><img src="./images/certificates/completebegineer.png" class="img-thumbnail" loading="lazy" alt="Complete Beginner" /></a></figure>
+                      <footer class="blockquote-footer">by <cite title="tryhackme.com">tryhackme.com</cite></footer>
+                    </div>
+                  </div>
+                  <div class="card">
+                    <div class="card-header">
+                      <h3 class="fw-bold text-dark">Pre Security</h3>
+                    </div>
+                    <div class="card-body">
+                      <figure><a href="./images/certificates/presecurity.png" class="lightbox-image" data-fancybox="certs" data-type="image"><img src="./images/certificates/presecurity.png" class="img-thumbnail" loading="lazy" alt="Pre Security" /></a></figure>
+                      <footer class="blockquote-footer">by <cite title="tryhackme.com">tryhackme.com</cite></footer>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="shine pt-5">
+                <div class="card-group">
+                  <div class="card">
+                    <div class="card-header">
+                      <h3 class="fw-bold text-dark">Web Fundamentals</h3>
+                    </div>
+                    <div class="card-body">
+                      <figure><a href="./images/certificates/webfundamnetals.png" class="lightbox-image" data-fancybox="certs" data-type="image"><img src="./images/certificates/webfundamnetals.png" class="img-thumbnail" loading="lazy" alt="Web Fundamentals" /></a></figure>
+                      <footer class="blockquote-footer">by <cite title="tryhackme.com">tryhackme.com</cite></footer>
+                    </div>
+                  </div>
+                  <div class="card">
+                    <div class="card-header">
+                      <h3 class="fw-bold text-dark">Offensive Pentesting</h3>
+                    </div>
+                    <div class="card-body">
+                      <figure><a href="./images/certificates/offensivepentest.png" class="lightbox-image" data-fancybox="certs" data-type="image"><img src="./images/certificates/offensivepentest.png" class="img-thumbnail" loading="lazy" alt="Offensive Pentesting" /></a></figure>
+                      <footer class="blockquote-footer">by <cite title="tryhackme.com">tryhackme.com</cite></footer>
+                    </div>
+                  </div>
+                </div>
+              </div>
+                        <div class="shine pt-5">
+                <div class="card-group">
+                  <div class="card">
+                    <div class="card-header">
+                      <h3 class="fw-bold text-dark">Pentest+ Learning Path</h3>
+                    </div>
+                    <div class="card-body">
+                      <figure><a href="./images/certificates/comptia+.png" class="lightbox-image" data-fancybox="certs" data-type="image"><img src="./images/certificates/comptia+.png" class="img-thumbnail" loading="lazy" alt="Pentest+ Learning Path" /></a></figure>
+                      <footer class="blockquote-footer">by <cite title="tryhackme.com">tryhackme.com</cite></footer>
+                    </div>
+                  </div>
+                  <div class="card">
+                    <div class="card-header">
+                      <h3 class="fw-bold text-dark">Cyber Defence</h3>
+                    </div>
+                    <div class="card-body">
+                      <figure><a href="./images/certificates/cyberdefence.png" class="lightbox-image" data-fancybox="certs" data-type="image"><img src="./images/certificates/cyberdefence.png" class="img-thumbnail" loading="lazy" alt="Cyber Defence" /></a></figure>
+                      <footer class="blockquote-footer">by <cite title="tryhackme.com">tryhackme.com</cite></footer>
+                    </div>
+                  </div>
+                </div>
+                </div>
+
+
+                  <div class="shine pt-5">
+                    <div class="card-group">
+                      <div class="card">
+                        <div class="card-header">
+                          <h3 class="fw-bold text-dark">ADVENT OF CYBER 2021</h3>
+                        </div>
+                        <div class="card-body">
+                          <figure><a href="./images/certificates/cyber2021.png" class="lightbox-image" data-fancybox="certs" data-type="image"><img src="./images/certificates/cyber2021.png" class="img-thumbnail" loading="lazy" alt="Python Core" /></a></figure>
+                          <footer class="blockquote-footer">by <cite title="sololearn.com">tryhackme.com</cite></footer>
+                        </div>
+                      </div>
+                      <div class="card">
+                        <div class="card-header">
+                          <h3 class="fw-bold text-dark">ETHICAL HACKING FOR BEGINNERS</h3>
+                        </div>
+                        <div class="card-body">
+                          <figure><a href="./images/certificates/cehbeg.png" class="lightbox-image" data-fancybox="certs" data-type="image"><img src="./images/certificates/cehbeg.png" class="img-thumbnail" loading="lazy" alt="MICROSOFT WHITE HACKER" /></a></figure>
+                          <footer class="blockquote-footer">by <cite title="simplilearn.com">simplilearn.com</cite></footer>
+                        </div>
+                      </div>
+                        <div class="center-box">
+                            <div class="center-inner">
+                                <div class="sec-title light">
+                                    <span class="title">MY CERTIFICATIONS</span>
+                                    <h2>PROGRAMMING CERTIFICATIONS</h2>
+                                </div>
+                                
+
+            
+                      <div class="shine pt-5">
+                        <div class="card-group">
+                      <div class="card">
+                        <div class="card-header">
+                          <h3 class="fw-bold text-dark">PYTHON CORE</h3>
+                        </div>
+                        <div class="card-body">
+                          <figure><a href="./images/certificates/pycore" class="lightbox-image" data-fancybox="certs" data-type="image"><img src="./images/certificates/pycore" class="img-thumbnail" loading="lazy" alt="Complete Beginner" /></a></figure>
+                          <footer class="blockquote-footer">by <cite title="sololearn.com">sololearn.com</cite></footer>
+                        </div>
+                      </div>
+                      <div class="card">
+                        <div class="card-header">
+                          <h3 class="fw-bold text-dark">PYTHON DATA STRUCTURES</h3>
+                        </div>
+                        <div class="card-body">
+                          <figure><a href="./images/certificates/ds.png" class="lightbox-image" data-fancybox="certs" data-type="image"><img src="./images/certificates/ds.png" class="img-thumbnail" loading="lazy" alt="Pre Security" /></a></figure>
+                          <footer class="blockquote-footer">by <cite title="sololearn.com">sololearn.com</cite></footer>
+                        </div>
+                      </div>              
+                  <div class="shine pt-5">
+                    <div class="card-group">
+                      <div class="card">
+                        <div class="card-header">
+                          <h3 class="fw-bold text-dark">PYTHON FOR BEGINNERS</h3>
+                        </div>
+                        <div class="card-body">
+                          <figure><a href="./images/certificates/pybegineer" class="lightbox-image" data-fancybox="certs" data-type="image"><img src="./images/certificates/pybegineer" class="img-thumbnail" loading="lazy" alt="Complete Beginner" /></a></figure>
+                          <footer class="blockquote-footer">by <cite title="sololearn.com">sololearn.com</cite></footer>
+                        </div>
+                      </div>
+                      <div class="card">
+                        <div class="card-header">
+                          <h3 class="fw-bold text-dark">SQL</h3>
+                        </div>
+                        <div class="card-body">
+                          <figure><a href="./images/certificates/sql" class="lightbox-image" data-fancybox="certs" data-type="image"><img src="./images/certificates/sql" class="img-thumbnail" loading="lazy" alt="Pre Security" /></a></figure>
+                          <footer class="blockquote-footer">by <cite title="sololearn.com">sololearn.com</cite></footer>
+                        </div>
+                      </div>
+
+                  <div class="shine pt-5">
+                    <div class="card-group">
+                      <div class="card">
+                        <div class="card-header">
+                          <h3 class="fw-bold text-dark">PHP</h3>
+                        </div>
+                        <div class="card-body">
+                          <figure><a href="./images/certificates/php.png" class="lightbox-image" data-fancybox="certs" data-type="image"><img src="./images/certificates/php.png" class="img-thumbnail" loading="lazy" alt="Complete Beginner" /></a></figure>
+                          <footer class="blockquote-footer">by <cite title="sololearn.com">sololearn.com</cite></footer>
+                        </div>
+                      </div>
+                      <div class="card">
+                        <div class="card-header">
+                          <h3 class="fw-bold text-dark">HTML</h3>
+                        </div>
+                        <div class="card-body">
+                          <figure><a href="./images/certificates/html" class="lightbox-image" data-fancybox="certs" data-type="image"><img src="./images/certificates/html" class="img-thumbnail" loading="lazy" alt="Pre Security" /></a></figure>
+                          <footer class="blockquote-footer">by <cite title="sololearn.com">sololearn.com</cite></footer>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                <!----  <div class="shine pt-5">
+                    <div class="card-group">
+                      <div class="card">
+                        <div class="card-header">
+                          <h3 class="fw-bold text-dark">HTML</h3>
+                        </div>
+                        <div class="card-body">
+                          <figure><a href="./images/certificates/html" class="lightbox-image" data-fancybox="certs" data-type="image"><img src="./images/certificates/html" class="img-thumbnail" loading="lazy" alt="Web Fundamentals" /></a></figure>
+                          <footer class="blockquote-footer">by <cite title="sololearn.com">sololearn.com</cite></footer>
+                        </div>
+                      </div>---->
+                     
+                </div>
+            </section>
+
+     
+            <!-- End Portfolio Section -->
+
+        <!-- Services Section -->
+        <section class="section pp-scrollable" id="Work">
+<div class="work-section">
+<div class="sec-icon"><span class="flaticon-home-page"></span></div>
+<div class="sec-count">06</div>
+<div class="sec-float-text"><span>W</span><span>O</span><span>R</span><span>K</span></div>
+<div class="auto-container"><div class="sec-title"><span class="title">CASE STUDIES</span><h2>Featured Work</h2></div>
+<div class="work-grid"><article><p class="tag">Personal project</p><h3>Home server failover</h3><svg viewBox="0 0 320 190" role="img" aria-label="Failover design: visitors reach a virtual address that follows whichever server is active"><defs><marker id="a89" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs><line x1="140" y1="52" x2="80" y2="98" stroke="currentColor" stroke-width="1.5" marker-end="url(#a89)"/><line x1="180" y1="52" x2="240" y2="98" stroke="currentColor" stroke-width="1.5" marker-end="url(#a89)"/><line x1="144" y1="124" x2="176" y2="124" stroke="currentColor" stroke-width="1.5" marker-end="url(#a89)"/><g><rect x="91" y="4" width="138" height="48" rx="10" fill="var(--card)" stroke="var(--accent)" stroke-width="1.5"/><text x="160" y="25" text-anchor="middle" font-weight="700" font-size="13" fill="var(--text)">Visitors</text><text x="160" y="41" text-anchor="middle" font-size="11" fill="var(--muted)">Cloudflare / private VPN</text></g><g><rect x="4" y="100" width="138" height="48" rx="10" fill="var(--card)" stroke="var(--accent)" stroke-width="1.5"/><text x="73" y="121" text-anchor="middle" font-weight="700" font-size="13" fill="var(--text)">Primary server</text><text x="73" y="137" text-anchor="middle" font-size="11" fill="var(--muted)">Ubuntu, active</text></g><g><rect x="178" y="100" width="138" height="48" rx="10" fill="var(--card)" stroke="var(--accent)" stroke-width="1.5"/><text x="247" y="121" text-anchor="middle" font-weight="700" font-size="13" fill="var(--text)">Standby server</text><text x="247" y="137" text-anchor="middle" font-size="11" fill="var(--muted)">takes over on failure</text></g></svg>
+<dl><dt>Problem</dt><dd>If my home server stopped, everything on it stopped with it.</dd><dt>Solution</dt><dd>A second machine on standby with automatic failover and failback, a virtual address that follows the active server, and daily configuration backups.</dd><dt>Result</dt><dd>Failover and failback worked in a power-off test.</dd></dl></article><article><p class="tag">Course project · team of 3 · in progress</p><h3>Hybrid identity and policy modernization</h3><svg viewBox="0 0 320 190" role="img" aria-label="Planned migration: on-premises Active Directory syncs to Entra ID, and policies move from Group Policy to Intune"><defs><marker id="a112" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs><line x1="144" y1="44" x2="176" y2="44" stroke="currentColor" stroke-width="1.5" marker-end="url(#a112)"/><line x1="144" y1="144" x2="176" y2="144" stroke="currentColor" stroke-width="1.5" marker-end="url(#a112)"/><g><rect x="4" y="20" width="138" height="48" rx="10" fill="var(--card)" stroke="var(--accent)" stroke-width="1.5"/><text x="73" y="41" text-anchor="middle" font-weight="700" font-size="13" fill="var(--text)">Active Directory</text><text x="73" y="57" text-anchor="middle" font-size="11" fill="var(--muted)">on-premises</text></g><g><rect x="178" y="20" width="138" height="48" rx="10" fill="var(--card)" stroke="var(--accent)" stroke-width="1.5"/><text x="247" y="41" text-anchor="middle" font-weight="700" font-size="13" fill="var(--text)">Entra ID</text><text x="247" y="57" text-anchor="middle" font-size="11" fill="var(--muted)">cloud identity</text></g><g><rect x="4" y="120" width="138" height="48" rx="10" fill="var(--card)" stroke="var(--accent)" stroke-width="1.5"/><text x="73" y="141" text-anchor="middle" font-weight="700" font-size="13" fill="var(--text)">Group Policy</text><text x="73" y="157" text-anchor="middle" font-size="11" fill="var(--muted)">today</text></g><g><rect x="178" y="120" width="138" height="48" rx="10" fill="var(--card)" stroke="var(--accent)" stroke-width="1.5"/><text x="247" y="141" text-anchor="middle" font-weight="700" font-size="13" fill="var(--text)">Intune</text><text x="247" y="157" text-anchor="middle" font-size="11" fill="var(--muted)">target</text></g></svg>
+<dl><dt>Problem</dt><dd>A mid-sized organization manages devices with on-premises Group Policy.</dd><dt>Plan</dt><dd>Move to Intune in phases: pilot, coexistence, then cloud-first.</dd><dt>My part</dt><dd>Cloud architecture, identity sync with Entra Connect, hybrid verification and proof-of-concept documentation.</dd></dl></article></div></div></div></section>
+<section class="section light-section pp-scrollable" id="Projects">
+            <div class="news-section">
+                <div class="sec-icon"><span class="flaticon-writing"></span></div>
+                <div class="sec-count">07</div>
+                <div class="sec-float-text">
+                    <span>P</span>
+                    <span>R</span>
+                    <span>O</span>
+                    <span>J</span>                   
+                    <span>E</span>
+                    <span>C</span>
+                    <span>T</span>
+                    <span>S</span>
+                </div>
+                <div class="auto-container">
+                    <div class="center-box">
+                        <div class="center-inner">
+                            <div class="row">
+                                <div class="col-lg-6 col-md-6">
+                                    <div class="sec-title">
+                                        <span class="title"> PROJECTS</span>
+                                        <h2>My Best Projects</h2>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-md-6 view-all">
+                                    <a href="https://github.com/ALBINPRAVEEN?tab=repositories" class="theme-btn btn-style-two"><span class="btn-title">View All</span></a>
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <!-- News Block -->
+                                <div class="news-block col-lg-4 col-md-6 col-sm-12">
+                                    <div class="inner-box">
+                                        <div class="image-box">
+                                            <figure class="image"><img src="images/project/cube.webp" alt="" /></figure>
+                                            <a href="https://rubix-cube.vercel.app/" class="overlay-link"></a>
+                                        </div>
+                                        <div class="lower-content">
+                                            <div class="date">Game</div>
+                                            <h3><a href="https://rubix-cube.vercel.app/">Rubik's Cube Game</a></h3>
+                                            <a href="https://rubix-cube.vercel.app/" class="link">
+                                                <span class="read-more">Goto Game</span>
+                                                <span class="icon flaticon-next-1"></span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- News Block -->
+                                <div class="news-block col-lg-4 col-md-6 col-sm-12">
+                                    <div class="inner-box">
+                                        <div class="image-box">
+                                            <figure class="image"><img src="images/project/musicplayer.jpg" alt="" /></figure>
+                                            <a href="https://music-player-seven-sigma.vercel.app/" class="overlay-link"></a>
+                                        </div>
+                                        <div class="lower-content">
+                                            <div class="date">Music Player</div>
+                                            <h3><a href="https://music-player-seven-sigma.vercel.app/">Music Player Web App</a></h3>
+                                            <a href="https://music-player-seven-sigma.vercel.app/" class="link">
+                                                <span class="read-more">Goto Player</span>
+                                                <span class="icon flaticon-next-1"></span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- News Block -->
+                                <div class="news-block col-lg-4 col-md-6 col-sm-12">
+                                    <div class="inner-box">
+                                        <div class="image-box">
+                                            <figure class="image"><img src="images/project/clock.webp" alt="" /></figure>
+                                            <a href="https://clock-ui-ten.vercel.app/" class="overlay-link"></a>
+                                        </div>
+                                        <div class="lower-content">
+                                            <div class="date">Clock UI</div>
+                                            <h3><a href="https://clock-ui-ten.vercel.app/">Clock UI</a></h3>
+                                            <a href="https://clock-ui-ten.vercel.app/" class="link">
+                                                <span class="read-more">Goto Projects</span>
+                                                <span class="icon flaticon-next-1"></span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+   <!-- News Block -->
+                                <div class="news-block col-lg-4 col-md-6 col-sm-12">
+                                    <div class="inner-box">
+                                        <div class="image-box">
+                                            <figure class="image"><img src="images/project/birthday.webp" alt="" /></figure>
+                                            <a href="https://albinpraveen.github.io/birthday/" class="overlay-link"></a>
+                                        </div>
+                                        <div class="lower-content">
+                                            <div class="date">Website</div>
+                                            <h3><a href="https://albinpraveen.github.io/birthday/">Birthday Wish Website</a></h3>
+                                            <a href="https://albinpraveen.github.io/birthday/" class="link">
+                                                <span class="read-more">Goto website</span>
+                                                <span class="icon flaticon-next-1"></span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="news-block col-lg-4 col-md-6 col-sm-12">
+                                    <div class="inner-box">
+                                        <div class="image-box">
+                                            <figure class="image"><img src="images/project/musicplayer.webp" alt="" /></figure>
+                                            <a href="https://music-web-app-xi.vercel.app/" class="overlay-link"></a>
+                                        </div>
+                                        <div class="lower-content">
+                                            <div class="date">Website</div>
+                                            <h3><a href="https://music-web-app-xi.vercel.app/">Music Player Web App</a></h3>
+                                            <a href="https://music-web-app-xi.vercel.app/" class="link">
+                                                <span class="read-more">Goto Project</span>
+                                                <span class="icon flaticon-next-1"></span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+  <!-- News Block -->
+
+                                <!-- News Block -->
+                                <div class="news-block col-lg-4 col-md-6 col-sm-12">
+                                    <div class="inner-box">
+                                        <div class="image-box">
+                                            <figure class="image"><img src="images/project/weather.webp" alt="" /></figure>
+                                            <a href="https://weather-app-albin.vercel.app/" class="overlay-link"></a>
+                                        </div>
+                                        <div class="lower-content">
+                                            <div class="date">Website</div>
+                                            <h3><a href="https://weather-app-albin.vercel.app/">Weather App</a></h3>
+                                            <a href="https://weather-app-albin.vercel.app/" class="link">
+                                                <span class="read-more">Goto Website</span>
+                                                <span class="icon flaticon-next-1"></span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="news-block col-lg-4 col-md-6 col-sm-12">
+                                    <div class="inner-box">
+                                        <div class="image-box">
+                                            <figure class="image"><img src="images/project/video.webp" alt="" /></figure>
+                                            <a href="https://github.com/ALBINPRAVEEN/AlbyVideoVc" class="overlay-link"></a>
+                                        </div>
+                                        <div class="lower-content">
+                                            <div class="date">Bot</div>
+                                            <h3><a href="https://github.com/ALBINPRAVEEN/AlbyVideoVc">Telegram Cinema Bot</a></h3>
+                                            <a href="https://github.com/ALBINPRAVEEN/AlbyVideoVc" class="link">
+                                                <span class="read-more">Goto Project</span>
+                                                <span class="icon flaticon-next-1"></span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- News Block -->
+                                <div class="news-block col-lg-4 col-md-6 col-sm-12">
+                                    <div class="inner-box">
+                                        <div class="image-box">
+                                            <figure class="image"><img src="images/project/radio.png" alt="" /></figure>
+                                            <a href="https://malayalam.albinpraveen.com/" class="overlay-link"></a>
+                                        </div>
+                                        <div class="lower-content">
+                                            <div class="date">Website</div>
+                                            <h3><a href="https://malayalam.albinpraveen.com/">Malayalam Radio</a></h3>
+                                            <a href="https://malayalam.albinpraveen.com/" class="link">
+                                                <span class="read-more">Goto Website</span>
+                                                <span class="icon flaticon-next-1"></span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- News Block -->
+                                <div class="news-block col-lg-4 col-md-6 col-sm-12">
+                                    <div class="inner-box">
+                                        <div class="image-box">
+                                            <figure class="image"><img src="images/project/pixel.png" alt="" /></figure>
+                                            <a href="https://pixelgame.vercel.app/" class="overlay-link"></a>
+                                        </div>
+                                        <div class="lower-content">
+                                            <div class="date">Website</div>
+                                            <h3><a href="https://pixelgame.vercel.app/">Pixel Game</a></h3>
+                                            <a href="https://pixelgame.vercel.app/" class="link">
+                                                <span class="read-more">Goto Website</span>
+                                                <span class="icon flaticon-next-1"></span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- News Block -->
+                                <div class="news-block col-lg-4 col-md-6 col-sm-12">
+                                    <div class="inner-box">
+                                        <div class="image-box">
+                                            <figure class="image"><img src="images/project/github.webp" alt="" /></figure>
+                                            <a href="https://github-app-pink.vercel.app/" class="overlay-link"></a>
+                                        </div>
+                                        <div class="lower-content">
+                                            <div class="date">Website</div>
+                                            <h3><a href="https://github-app-pink.vercel.app/">Github App</a></h3>
+                                            <a href="https://github-app-pink.vercel.app/" class="link">
+                                                <span class="read-more">Goto Website</span>
+                                                <span class="icon flaticon-next-1"></span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- News Block -->
+                                <div class="news-block col-lg-4 col-md-6 col-sm-12">
+                                    <div class="inner-box">
+                                        <div class="image-box">
+                                            <figure class="image"><img src="images/project/prgm.webp" alt="" /></figure>
+                                            <a href="https://editor-io-tau.vercel.app/" class="overlay-link"></a>
+                                        </div>
+                                        <div class="lower-content">
+                                            <div class="date">Website</div>
+                                            <h3><a href="https://editor-io-tau.vercel.app/">Text Editor</a></h3>
+                                            <a href="https://editor-io-tau.vercel.app/" class="link">
+                                                <span class="read-more">Goto Website</span>
+                                                <span class="icon flaticon-next-1"></span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- News Block -->
+                                <div class="news-block col-lg-4 col-md-6 col-sm-12">
+                                    <div class="inner-box">
+                                        <div class="image-box">
+                                            <figure class="image"><img src="images/project/code.webp" alt="" /></figure>
+                                          <a href="https://github.com/ALBINPRAVEEN/ALBY-TERMUX" class="overlay-link"></a>
+                                        </div>
+                                        <div class="lower-content">
+                                            <div class="date">Website</div>
+                                            <h3><a href="https://github.com/ALBINPRAVEEN/ALBY-TERMUX">Termux Custom Theme</a></h3>
+                                            <a href="https://github.com/ALBINPRAVEEN/ALBY-TERMUX" class="link">
+                                                <span class="read-more">Goto Project</span>
+                                                <span class="icon flaticon-next-1"></span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="news-block col-lg-4 col-md-6 col-sm-12">
+                                    <div class="inner-box">
+                                        <div class="image-box">
+                                            <figure class="image"><img src="images/project/dcai.webp" alt="" /></figure>
+                                            <a href="https://github.com/ALBINPRAVEEN/AlbyVideoPlayer1" class="overlay-link"></a>
+                                        </div>
+                                        <div class="lower-content">
+                                            <div class="date">Bot</div>
+                                            <h3><a href="https://github.com/ALBINPRAVEEN/AlbyVideoPlayer1">Telegram Video Bot</a></h3>
+                                            <a href="https://github.com/ALBINPRAVEEN/AlbyVideoPlayer1" class="link">
+                                                <span class="read-more">Goto Project</span>
+                                                <span class="icon flaticon-next-1"></span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                                                   <!-- News Block -->
+                                <div class="news-block col-lg-4 col-md-6 col-sm-12">
+                                    <div class="inner-box">
+                                        <div class="image-box">
+                                            <figure class="image"><img src="images/project/christ.webp" alt="" /></figure>
+                                            <a href="https://editor-io-tau.vercel.app/" class="overlay-link"></a>
+                                        </div>
+                                        <div class="lower-content">
+                                            <div class="date">Website</div>
+                                            <h3><a href="https://christ.albinpraveen.com/">Christian Malyalam Radio</a></h3>
+                                            <a href="https://christ.albinpraveen.com/" class="link">
+                                                <span class="read-more">Goto Website</span>
+                                                <span class="icon flaticon-next-1"></span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="news-block col-lg-4 col-md-6 col-sm-12">
+                                    <div class="inner-box">
+                                        <div class="image-box">
+                                            <figure class="image"><img src="images/project/torrent.webp" alt="" /></figure>
+                                            <a href="https://albinpraveen.github.io/magnet-player/" class="overlay-link"></a>
+                                        </div>
+                                        <div class="lower-content">
+                                            <div class="date">Website</div>
+                                            <h3><a href="https://albinpraveen.github.io/magnet-player/">Torrent web Player</a></h3>
+                                            <a href="https://albinpraveen.github.io/magnet-player/" class="link">
+                                                <span class="read-more">Goto Project</span>
+                                                <span class="icon flaticon-next-1"></span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End Services Section -->
+
+
+
+        <!-- Contact Section -->
+        <section class="section pp-scrollable" id="contact">
+            <div class="contact-section">
+                <div class="sec-icon"><span class="flaticon-support-2"></span></div>
+                <div class="sec-count">08</div>
+                <div class="sec-float-text">
+                    <span>C</span>
+                    <span>O</span>
+                    <span>N</span>
+                    <span>T</span>
+                    <span>A</span>
+                    <span>C</span>
+                    <span>T</span>
+                </div>
+                <div class="auto-container">
+                    <div class="center-box">
+                        <div class="center-inner">
+                            <div class="sec-title light">
+                                <span class="title">FEEL FREE TO CONTACT ME ANY TIME</span>
+                                <h2>Get in touch today</h2>
+                            </div>
+
+                            <div class="row">
+                                <div class="contact-info-block col-lg-6 col-md-6 col-sm-12">
+                                    <div class="inner">
+                                        <span class="icon flaticon-envelope"></span> 
+                                        <h4>Email</h4>
+                                        <p><a href="mailto:hi@albinpraveen.com">hi@albinpraveen.com</a></p>
+                                    </div>
+                                </div>
+
+                                
+
+                                <div class="contact-info-block col-lg-6 col-md-6 col-sm-12">
+                                    <div class="inner">
+                                        <span class="icon flaticon-pin"></span> 
+                                        <h4>Location</h4>
+                                        <p>CANADA</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="contact-form">
+                                <form action="https://formsubmit.co/7abf26e252ce12491f5dbd878aaddf33" method="POST">
+                                    
+                                    <div class="row">
+                                        <div class="form-group col-lg-12 col-md-12 col-sm-12">
+                                            <div class="response"></div>
+                                        </div>
+
+
+
+                                        <div class="form-group col-lg-4 col-md-6 col-sm-12">
+                                            <input type="hidden" name="_captcha" value="false">
 <input type="text" name="_honey" tabindex="-1" autocomplete="off" hidden>
-<label>Name<input name="name" required autocomplete="name"></label><label>Email<input type="email" name="email" required autocomplete="email"></label>
-<label class="wide">Subject<input name="subject" required></label><label class="wide">Message<textarea name="message" rows="5" required></textarea></label>
-<button class="btn">Send message</button></form></section>
-</main>
-<footer>© <span>2026</span> Albin Praveen</footer>
+                                            <input type="hidden" name="_template" value="table">
+                                            <input type="hidden" name="_next" value="https://albinpraveen.com/thankyou.html">
+    
+                                            <label>Your Name*</label>
+                                            <input type="text" name="username" required class="username" placeholder="Type here *">
+                                        </div>
+
+                                        <div class="form-group col-lg-4 col-md-6 col-sm-12">
+                                            <label>Your Email*</label>
+                                            <input type="email" name="email" required class="email" placeholder="Type here">
+                                        </div>
+
+                                        <div class="form-group col-lg-4 col-md-12 col-sm-12">
+                                            <label>Your Subject*</label>
+                                            <input type="text" name="subject" required class="subject" placeholder="Type here">
+                                        </div>
+                                        
+                                        <div class="form-group col-lg-12 col-md-12 col-sm-12">
+                                            <label>Your Message*</label>
+                                            <textarea name="contact_message" required class="message" placeholder="Type here"></textarea>
+                                        </div>
+                                        
+                                        <div class="form-group col-lg-6 col-md-6 col-sm-12">
+                                            <button class="theme-btn btn-style-two" type="submit" id="submit">
+                                                <span class="btn-title">Submit <span class="icon flaticon-right-arrow"></span></span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <footer class="main-footer">
+                    <div class="auto-container">
+                        <div class="logo">
+                            <a href="./"><img src="images/logo.png" alt="" title=""></a>
+                        </div>
+                        <div class="text">If you want to reach out to me about anything, <Br> be it some doubt or just to hangout and talk or want to game together just ping me!! 😉.</div>
+                        <div class="copyright-text">MADE WITH ❤️ by <a href="https://www.instagram.com/i_am_albin_praveen/">ALBINPRAVEEN</a></div>
+                    </div>
+                </footer>
+        </section>
+        <!--End Contact Section -->
+
+    </div>
+
+    
+
+
+
+<button type="button" id="theme-toggle" aria-pressed="false" aria-label="Dark mode" title="Dark mode">☾</button>
+<!-- Scroll To Top -->
+<!---<script>
+    const disabledKeys = ["c", "C", "x", "u", "I"]; // keys that will be disabled
+  
+    const showAlert = e => {
+      e.preventDefault(); // preventing its default behaviour
+      return alert("Right click is disabled - ALBIN PRAVEEN");
+    }
+  
+    document.addEventListener("contextmenu", e => {
+      showAlert(e); // calling showAlert() function on mouse right click
+    });
+  
+    document.addEventListener("keydown", e => {
+      // calling showAlert() function, if the pressed key matched to disabled keys
+      if(e.ctrlKey && disabledKeys.includes(e.keyCode) || e.key === "F12") {
+        showAlert(e);
+      }
+    });
+  </script>--->
+  
+<script src="js/jquery.js"></script> 
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/jquery.fancybox.js"></script>
+<script src="js/appear.js"></script>
+<script src="js/owl.js"></script>
+<script src="js/wow.js"></script>
+<script src="js/parallax.min.js"></script>
+<script src="js/jquery.pagepiling.min.js"></script>
+<script src="js/isotope.js"></script>
+<script src="js/script.js"></script>
+<script src="js/extra.js"></script>
+</div><!-- Page Wrapper -->
 </body>
 </html>
+
